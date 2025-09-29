@@ -1,0 +1,11 @@
+{
+  "name": "garena-checker",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "start": "node bot.mjs" },
+  "dependencies": {
+    "playwright": "^1.46.0",
+    "csv-writer": "^1.6.0",
+    "yaml": "^2.5.1"
+  }
+}

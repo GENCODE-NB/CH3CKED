@@ -10,3 +10,4 @@ debug_dom/
 venv/
 __pycache__/
 *.pyc
+node_modules/
