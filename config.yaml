@@ -1,0 +1,11 @@
+login_url: "https://sso.garena.com/universal/login?locale=th"
+profile_urls:
+  - "https://account.garena.com/profile"
+  - "https://account.garena.com/"
+timeout_ms: 25000
+pause_between: 0.8
+jitter_range: [0.15, 0.45]
+headless: true
+concurrency: 3
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122 Safari/537.36"
+resumable: true

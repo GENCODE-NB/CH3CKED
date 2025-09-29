@@ -1,0 +1,12 @@
+# 🔐 กันไม่ให้ไฟล์ username:password เผลอหลุดขึ้น repo
+*.txt
+
+# 📊 กันโฟลเดอร์ผลลัพธ์และ logs ไม่ให้ commit
+results/
+logs/
+debug_dom/
+
+# 🐍 กัน environment ของ Python
+venv/
+__pycache__/
+*.pyc
